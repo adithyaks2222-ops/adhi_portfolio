@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#14161a"/>
+  <rect x="28" y="28" width="744" height="544" rx="24" fill="#060708" stroke="#c6ff3d" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="64" y="150" fill="#c6ff3d" font-family="monospace" font-size="22">PYTHON SOCKET SCANNER · CLI</text>
+  <text x="64" y="260" fill="#f1f2ec" font-family="sans-serif" font-weight="700" font-size="72">JARVX</text>
+  <text x="64" y="320" fill="#9197a0" font-family="monospace" font-size="24">// 8 common ports &amp; risk scoring</text>
+  <rect x="64" y="420" width="220" height="48" rx="12" fill="#c6ff3d"/>
+  <text x="174" y="451" text-anchor="middle" fill="#060708" font-family="monospace" font-weight="700" font-size="20">COMPLETED V1</text>
+</svg>
