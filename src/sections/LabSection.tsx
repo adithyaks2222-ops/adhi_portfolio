@@ -14,13 +14,15 @@ export type LabAnimationState =
   | 'SCROLL_INTERACTION'
   | 'EXITING_INTERACTIVE_MODE';
 
+const BASE = import.meta.env.BASE_URL;
+
 const LAB_SLIDE_MAP: Record<string, string> = {
-  codeburner: '/lab/codeburner.svg',
-  phisheye: '/lab/phisheye.svg',
-  starkforge: '/lab/starkforge.svg',
-  tagger: '/lab/tagger.svg',
-  gridverse: '/lab/gridverse.svg',
-  jarvx: '/lab/jarvx.svg',
+  codeburner: `${BASE}lab/codeburner.svg`,
+  phisheye: `${BASE}lab/phisheye.svg`,
+  starkforge: `${BASE}lab/starkforge.svg`,
+  tagger: `${BASE}lab/tagger.svg`,
+  gridverse: `${BASE}lab/gridverse.svg`,
+  jarvx: `${BASE}lab/jarvx.svg`,
 };
 
 export function LabSection() {

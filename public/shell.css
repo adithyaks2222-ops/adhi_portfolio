@@ -1,0 +1,140 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0c0e;
+  color: #f1f2ec;
+  font-family: 'Geist', system-ui, -apple-system, Arial, sans-serif;
+}
+
+.fallback-wrap {
+  max-width: 1324.8px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.fallback-header {
+  border-bottom: 1px solid rgba(241, 242, 236, 0.14);
+}
+
+.fallback-header-inner {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.fallback-brand {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #f1f2ec;
+  text-decoration: none;
+}
+
+.fallback-nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.fallback-nav a,
+.fallback-cta,
+.fallback-footer a {
+  color: #9197a0;
+  text-decoration: none;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+}
+
+.fallback-hero {
+  padding-top: 72px;
+  padding-bottom: 56px;
+}
+
+.fallback-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: #9197a0;
+}
+
+.fallback-h1 {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  font-size: clamp(36px, 5.5vw, 80px);
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+  margin: 16px 0;
+}
+
+.fallback-h1 span {
+  color: #c6ff3d;
+}
+
+.fallback-sub {
+  color: #9197a0;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.fallback-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.fallback-btn-lime {
+  background: #c6ff3d;
+  color: #060708;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fallback-btn-ghost {
+  border: 1px solid rgba(241, 242, 236, 0.22);
+  color: #f1f2ec;
+  padding: 14px 22px;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+.fallback-section {
+  padding-top: 32px;
+  padding-bottom: 56px;
+}
+
+.fallback-h2 {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  font-size: 28px;
+}
+
+.fallback-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.fallback-list li {
+  background: #14161a;
+  border: 1px solid rgba(241, 242, 236, 0.14);
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: #9197a0;
+}
+
+.fallback-list strong {
+  color: #f1f2ec;
+}
+
+.fallback-footer {
+  background: #060708;
+  border-top: 1px solid rgba(241, 242, 236, 0.14);
+  padding: 32px 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: #9197a0;
+}

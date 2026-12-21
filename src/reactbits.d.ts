@@ -1,3 +1,5 @@
+/// <reference types="vite/client" />
+
 import { CSSProperties, RefObject } from 'react';
 
 export interface CrosshairProps {

@@ -109,7 +109,7 @@ export function Footer() {
             text={PROFILE.wordmark}
             tag="div"
             mediaType="image"
-            src="/lab/wordmark-fill.svg"
+            src={`${import.meta.env.BASE_URL}lab/wordmark-fill.svg`}
             fillScale={1.3}
             parallax={72}
             reveal="fade"
