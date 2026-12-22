@@ -1430,12 +1430,10 @@ button {
    ========================================================= */
 .shlb-section {
   position: relative;
-  min-height: 135vh;
 }
 
 .shlb-sticky {
-  position: sticky;
-  top: 48px;
+  position: relative;
 }
 
 .shlb-media {

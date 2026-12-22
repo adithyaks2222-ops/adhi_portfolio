@@ -1158,9 +1158,9 @@ const FlexCarousel = ({
         dy = 0;
       }
       const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? height : 1;
-      const horizontal = Math.abs(dx) > Math.abs(dy);
+      const horizontal = Math.abs(dx) > Math.abs(dy) * 1.5 && Math.abs(dx) > 4;
       if (!horizontal && !s.captureWheel) return;
-      e.preventDefault();
+      if (e.cancelable) e.preventDefault();
       skipIntro();
       interactedAt = performance.now();
       if (closeFocus()) return;
@@ -1220,7 +1220,7 @@ const FlexCarousel = ({
     container.addEventListener('pointerup', onPointerUp);
     container.addEventListener('pointerleave', onPointerLeave);
     container.addEventListener('pointercancel', onPointerCancel);
-    container.addEventListener('wheel', onWheel, { passive: false });
+    container.addEventListener('wheel', onWheel, { passive: !captureWheel });
     container.addEventListener('keydown', onKeyDown);
     container.addEventListener('focus', onFocus);
     container.addEventListener('blur', onBlur);
