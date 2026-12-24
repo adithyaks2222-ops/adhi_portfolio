@@ -5,14 +5,16 @@
     <title>Redirecting — Adithya K. S.</title>
     <script>
       (function () {
+        var base = '/adhi_portfolio';
         var path = window.location.pathname;
         var search = window.location.search || '';
         var hash = window.location.hash || '';
-        if (!hash && path && path !== '/') {
-          var clean = path.replace(/^\/[^/]+\//, '/');
-          window.location.replace('./#' + clean + search);
+        if (!hash && path && path !== '/' && path !== base && path !== base + '/') {
+          var clean = path.indexOf(base) === 0 ? path.slice(base.length) : path;
+          if (!clean.startsWith('/')) clean = '/' + clean;
+          window.location.replace(base + '/#' + clean + search);
         } else {
-          window.location.replace('./');
+          window.location.replace(base + '/');
         }
       })();
     </script>

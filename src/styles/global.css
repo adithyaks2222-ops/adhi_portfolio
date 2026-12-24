@@ -1,0 +1,119 @@
+:root {
+  /* Core Palette (exact reference tokens) */
+  --bg: #0b0c0e;
+  --well: #060708;
+  --plate: #14161a;
+  --fg: #f1f2ec;
+  --muted: #9197a0;
+  --lime: #c6ff3d;
+  --violet: #8b7bff;
+  --border-solid: #25272c;
+
+  /* Translucent Strokes & Surfaces */
+  --line-14: rgba(241, 242, 236, 0.14);
+  --line-22: rgba(241, 242, 236, 0.22);
+  --line-08: rgba(241, 242, 236, 0.08);
+  --ghost-bg: rgba(11, 12, 14, 0.55);
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, Arial, sans-serif;
+  --font-sans: 'Geist', system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1324.8px;
+  --pad-x: 56px;
+  --pad-y: 129.6px;
+  --header-h: 88px;
+
+  /* Radii */
+  --radius-card: 14px;
+  --radius-media: 9px;
+  --radius-chip: 7px;
+  --radius-btn: 14px;
+  --radius-btn-sm: 12px;
+
+  /* Easing */
+  --ease-out-expo: cubic-bezier(0.16, 0.84, 0.24, 1);
+  --ease-btn: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --pad-x: 32px;
+    --pad-y: 96px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --pad-x: 20px;
+    --pad-y: 68px;
+    --header-h: 68px;
+  }
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  min-height: 100vh;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 3px;
+}
